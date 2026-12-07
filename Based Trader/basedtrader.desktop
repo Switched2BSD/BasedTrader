@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=BASED TRADER
+GenericName=Base dip detector
+Comment=Base-chain dip intelligence and limit-buy studio
+Exec="/home/chris/Apps/Based Trader/run_gui.sh"
+Path=/home/chris/Apps/Based Trader
+Icon=/home/chris/Apps/Based Trader/data/icon.png
+Terminal=false
+Categories=Finance;Office;
+StartupNotify=true

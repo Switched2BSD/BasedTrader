@@ -1,0 +1,4972 @@
+{
+ "pool": 60,
+ "studied": 53,
+ "skipped": [],
+ "universe": 1002,
+ "eligible": 248,
+ "gated": 754,
+ "verified": 53,
+ "stale": [],
+ "detail": [
+  {
+   "symbol": "USDC",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "WBTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "CBBTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "USDE",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "WEETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "RLUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "EURSAFO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "PAXG",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "OUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "GHO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "JAAA",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "USD0",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "EURC",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "RETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "EUTBL",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "RSETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "LSETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "WETH",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "REUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CBETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "ZRO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 40% circulating"
+  },
+  {
+   "symbol": "SAFO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "AERO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 37% circulating"
+  },
+  {
+   "symbol": "APXUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "MGLO",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "LBTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "USTBL",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "GTBTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "AUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "TBTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "O",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "CRVUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CBXRP",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "USDAI",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "THBILL",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "APYUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "ALFW",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "WSTETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "UUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "SOSO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 37% circulating"
+  },
+  {
+   "symbol": "WSRUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CHFAU",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "FRXUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "KNTQ",
+   "status": "filtered",
+   "reason": "unlock overhang: only 38% circulating"
+  },
+  {
+   "symbol": "CGUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "BR",
+   "status": "filtered",
+   "reason": "unlock overhang: only 30% circulating"
+  },
+  {
+   "symbol": "AERO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 10% circulating"
+  },
+  {
+   "symbol": "ICNT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 36% circulating"
+  },
+  {
+   "symbol": "GBPSAFO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "BRLV",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "EZETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "BRZ",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "DOLA",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "FOLKS",
+   "status": "filtered",
+   "reason": "unlock overhang: only 37% circulating"
+  },
+  {
+   "symbol": "ACU",
+   "status": "filtered",
+   "reason": "unlock overhang: only 45% circulating"
+  },
+  {
+   "symbol": "BABYDOGE",
+   "status": "filtered",
+   "reason": "unlock overhang: only 44% circulating"
+  },
+  {
+   "symbol": "CHIP",
+   "status": "filtered",
+   "reason": "unlock overhang: only 20% circulating"
+  },
+  {
+   "symbol": "MSUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "ZCHF",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "VELVET",
+   "status": "filtered",
+   "reason": "unlock overhang: only 47% circulating"
+  },
+  {
+   "symbol": "OPG",
+   "status": "filtered",
+   "reason": "unlock overhang: only 25% circulating"
+  },
+  {
+   "symbol": "EURSPKCC",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "ELSA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 31% circulating"
+  },
+  {
+   "symbol": "KAITO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 24% circulating"
+  },
+  {
+   "symbol": "EUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "POD",
+   "status": "filtered",
+   "reason": "unlock overhang: only 17% circulating"
+  },
+  {
+   "symbol": "TGBP",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "LUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "USDT",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "MAGIC",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "JTRSY",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "CTR",
+   "status": "filtered",
+   "reason": "unlock overhang: only 15% circulating"
+  },
+  {
+   "symbol": "SIGN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 28% circulating"
+  },
+  {
+   "symbol": "MOCA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 55% circulating"
+  },
+  {
+   "symbol": "RIVER",
+   "status": "filtered",
+   "reason": "unlock overhang: only 41% circulating"
+  },
+  {
+   "symbol": "RAVE",
+   "status": "filtered",
+   "reason": "unlock overhang: only 27% circulating"
+  },
+  {
+   "symbol": "AVNT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 40% circulating"
+  },
+  {
+   "symbol": "WRSETH",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "VANA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 26% circulating"
+  },
+  {
+   "symbol": "MUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "BOLD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "AUKI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 55% circulating"
+  },
+  {
+   "symbol": "MOVE",
+   "status": "filtered",
+   "reason": "unlock overhang: only 48% circulating"
+  },
+  {
+   "symbol": "EDGE",
+   "status": "filtered",
+   "reason": "unlock overhang: only 28% circulating"
+  },
+  {
+   "symbol": "KGEN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 27% circulating"
+  },
+  {
+   "symbol": "SUPEROETHB",
+   "status": "filtered",
+   "reason": "liquid-staking or restaking receipt"
+  },
+  {
+   "symbol": "DEJAAA",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "USDSM",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "B3",
+   "status": "filtered",
+   "reason": "unlock overhang: only 46% circulating"
+  },
+  {
+   "symbol": "ZORA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 45% circulating"
+  },
+  {
+   "symbol": "ZBT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 33% circulating"
+  },
+  {
+   "symbol": "HOME",
+   "status": "filtered",
+   "reason": "unlock overhang: only 44% circulating"
+  },
+  {
+   "symbol": "XSGD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CBZEC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "AI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 13% circulating"
+  },
+  {
+   "symbol": "SLC",
+   "status": "filtered",
+   "reason": "unlock overhang: only 36% circulating"
+  },
+  {
+   "symbol": "ZEST",
+   "status": "filtered",
+   "reason": "unlock overhang: only 15% circulating"
+  },
+  {
+   "symbol": "SOGNI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 42% circulating"
+  },
+  {
+   "symbol": "CHFSAFO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "RSC",
+   "status": "filtered",
+   "reason": "unlock overhang: only 40% circulating"
+  },
+  {
+   "symbol": "BSB",
+   "status": "filtered",
+   "reason": "unlock overhang: only 26% circulating"
+  },
+  {
+   "symbol": "SBC",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "USDO",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "WMTX",
+   "status": "filtered",
+   "reason": "unlock overhang: only 43% circulating"
+  },
+  {
+   "symbol": "XDP",
+   "status": "filtered",
+   "reason": "unlock overhang: only 10% circulating"
+  },
+  {
+   "symbol": "UKTBL",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "HAIR",
+   "status": "filtered",
+   "reason": "unlock overhang: only 46% circulating"
+  },
+  {
+   "symbol": "MEY",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "FLOCK",
+   "status": "filtered",
+   "reason": "unlock overhang: only 53% circulating"
+  },
+  {
+   "symbol": "WCT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 51% circulating"
+  },
+  {
+   "symbol": "OGN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 53% circulating"
+  },
+  {
+   "symbol": "BREV",
+   "status": "filtered",
+   "reason": "unlock overhang: only 25% circulating"
+  },
+  {
+   "symbol": "DGLD",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "HYPER",
+   "status": "filtered",
+   "reason": "unlock overhang: only 42% circulating"
+  },
+  {
+   "symbol": "EUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "FXUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "MIRA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 40% circulating"
+  },
+  {
+   "symbol": "HALO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 30% circulating"
+  },
+  {
+   "symbol": "ERA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 17% circulating"
+  },
+  {
+   "symbol": "AXIS",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "BOX",
+   "status": "filtered",
+   "reason": "unlock overhang: only 52% circulating"
+  },
+  {
+   "symbol": "ORDER",
+   "status": "filtered",
+   "reason": "unlock overhang: only 44% circulating"
+  },
+  {
+   "symbol": "YU",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "ANTS",
+   "status": "filtered",
+   "reason": "unlock overhang: only 28% circulating"
+  },
+  {
+   "symbol": "ROLL",
+   "status": "filtered",
+   "reason": "unlock overhang: only 15% circulating"
+  },
+  {
+   "symbol": "KAT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 34% circulating"
+  },
+  {
+   "symbol": "TRUST",
+   "status": "filtered",
+   "reason": "unlock overhang: only 18% circulating"
+  },
+  {
+   "symbol": "UP",
+   "status": "filtered",
+   "reason": "unlock overhang: only 25% circulating"
+  },
+  {
+   "symbol": "C",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "USDZ",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CBADA",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "XION",
+   "status": "filtered",
+   "reason": "unlock overhang: only 46% circulating"
+  },
+  {
+   "symbol": "PARTI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 23% circulating"
+  },
+  {
+   "symbol": "SAPIEN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 26% circulating"
+  },
+  {
+   "symbol": "MWXT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 22% circulating"
+  },
+  {
+   "symbol": "AIUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CBDOGE",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "SPKCC",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "CBHYPE",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "CP",
+   "status": "filtered",
+   "reason": "unlock overhang: only 29% circulating"
+  },
+  {
+   "symbol": "ASM",
+   "status": "filtered",
+   "reason": "unlock overhang: only 51% circulating"
+  },
+  {
+   "symbol": "CYS",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "UMIA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 42% circulating"
+  },
+  {
+   "symbol": "RECALL",
+   "status": "filtered",
+   "reason": "unlock overhang: only 29% circulating"
+  },
+  {
+   "symbol": "ROBO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 22% circulating"
+  },
+  {
+   "symbol": "USDBC",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "QUID",
+   "status": "filtered",
+   "reason": "unlock overhang: only 14% circulating"
+  },
+  {
+   "symbol": "ZARP",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "BUBI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 11% circulating"
+  },
+  {
+   "symbol": "USDX",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "CGN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 23% circulating"
+  },
+  {
+   "symbol": "ALIGN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 16% circulating"
+  },
+  {
+   "symbol": "SEND",
+   "status": "filtered",
+   "reason": "unlock overhang: only 37% circulating"
+  },
+  {
+   "symbol": "COMPUTE.R",
+   "status": "filtered",
+   "reason": "unlock overhang: only 15% circulating"
+  },
+  {
+   "symbol": "USFR",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "BTCUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "SOPH",
+   "status": "filtered",
+   "reason": "unlock overhang: only 54% circulating"
+  },
+  {
+   "symbol": "YOUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "RIZE",
+   "status": "filtered",
+   "reason": "unlock overhang: only 42% circulating"
+  },
+  {
+   "symbol": "ANY",
+   "status": "filtered",
+   "reason": "unlock overhang: only 22% circulating"
+  },
+  {
+   "symbol": "VYUSD",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "SCOR",
+   "status": "filtered",
+   "reason": "unlock overhang: only 8% circulating"
+  },
+  {
+   "symbol": "REPPO",
+   "status": "filtered",
+   "reason": "unlock overhang: only 44% circulating"
+  },
+  {
+   "symbol": "AIN",
+   "status": "filtered",
+   "reason": "unlock overhang: only 38% circulating"
+  },
+  {
+   "symbol": "MIA",
+   "status": "filtered",
+   "reason": "unlock overhang: only 55% circulating"
+  },
+  {
+   "symbol": "FROK",
+   "status": "filtered",
+   "reason": "unlock overhang: only 48% circulating"
+  },
+  {
+   "symbol": "PROMPT",
+   "status": "filtered",
+   "reason": "unlock overhang: only 39% circulating"
+  },
+  {
+   "symbol": "CHARRED",
+   "status": "filtered",
+   "reason": "tokenized treasury, gold or RWA"
+  },
+  {
+   "symbol": "CBLTC",
+   "status": "filtered",
+   "reason": "wrapped BTC / ETH major"
+  },
+  {
+   "symbol": "ZFI",
+   "status": "filtered",
+   "reason": "unlock overhang: only 50% circulating"
+  },
+  {
+   "symbol": "PLAY",
+   "status": "filtered",
+   "reason": "unlock overhang: only 7% circulating"
+  },
+  {
+   "symbol": "ALOT",
+   "status": "filtered",
+   "reason": "market cap $2.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "CORN",
+   "status": "filtered",
+   "reason": "market cap $2.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "RARI",
+   "status": "filtered",
+   "reason": "market cap $2.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "PROPS",
+   "status": "filtered",
+   "reason": "market cap $2.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "SNDKC",
+   "status": "filtered",
+   "reason": "market cap $2.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "LMTS",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "LFI",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "OWB",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZARU",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "EVAUSDT",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "ASK",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "LAPTOP",
+   "status": "filtered",
+   "reason": "market cap $1.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "DESPXA",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "LIKE",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "QUICK",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "REACT",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "ALU",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "DHT",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "JAAA",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "ALUSDB",
+   "status": "filtered",
+   "reason": "market cap $1.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "BT365",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "MSTRC",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "RNBW",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "FLOWER",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "VAPI",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "LUNA",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "OVR",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "GAME",
+   "status": "filtered",
+   "reason": "market cap $1.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "1R0R",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "WSUPEROETHB",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "PSC",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "VOY",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "CMC20",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "FUN",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "WXTZ",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "DAI",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "INTER",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "ELIZAOS",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "KENDU",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "EPIC",
+   "status": "filtered",
+   "reason": "market cap $1.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "IAERO",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "AUDM",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "AJNA",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ARG",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ANTC",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "PEPE",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ALTT",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHECK",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "SATA",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "KIT",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "AUDX",
+   "status": "filtered",
+   "reason": "market cap $1.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "BLUECHIP",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SKI",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "IRWA",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "EURA",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "GTUSDA",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "QCAD",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOLZ",
+   "status": "filtered",
+   "reason": "market cap $1.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "TOWNS",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPECTRA",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "XSWAP",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "IZI",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AURA",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WRP",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MSFTC",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "1F916",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WEXO",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WUSDM",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ANLOG",
+   "status": "filtered",
+   "reason": "market cap $1.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MYRC",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "EXTRA",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDUC",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CERE",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "HANDL",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "OVPP",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MUC",
+   "status": "filtered",
+   "reason": "market cap $1.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "THALES",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TKFG",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WHUF",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "A0T",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TRUF",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NYA",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BID",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "STRC",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "HAI",
+   "status": "filtered",
+   "reason": "market cap $1.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "KIBSHI",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "TRADE",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "RATSPEAK",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "CDXUSD",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "RISE",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "FLETH",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "IDRX",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZYPTO",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "DGUY",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "CXT",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDM",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOTTO",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "OFC",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "BORED",
+   "status": "filtered",
+   "reason": "market cap $1.0M is below the $2M minimum"
+  },
+  {
+   "symbol": "MEZO",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "VFY",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "SYND",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "KRAV",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "W0G",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPARK",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "UXRP",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "CPHY",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "SLINKY",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "MCADE",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "NEUY",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "OBT",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOB",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "BTC.\u210f",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "COPI",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "ABIL",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "PYTHUSDC",
+   "status": "filtered",
+   "reason": "market cap $0.9M is below the $2M minimum"
+  },
+  {
+   "symbol": "PATIENCE",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "POR",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "KATA",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDGLO",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "CNX",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "VANRY",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "BYTE",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "PRL",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "DSTRX",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "ARCX",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "MYTH",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "SHRUB",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZUZALU",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "NPT",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "DINO",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "TAROT",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "RUSSELL",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "COCORO",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "8LNDS",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "GOLD",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "HESTIA",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "UUSDC",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "COR",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "MIGGLES",
+   "status": "filtered",
+   "reason": "market cap $0.8M is below the $2M minimum"
+  },
+  {
+   "symbol": "NAMI",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOEW",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "SWEAT",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "CETES",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "WUF",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "RSGP",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "INFI",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDP",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "KAI",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "MT",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "HYDRA",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "TSLA",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "GLDT",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOGEGF",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "KOMPETE",
+   "status": "filtered",
+   "reason": "market cap $0.7M is below the $2M minimum"
+  },
+  {
+   "symbol": "YUNAI",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "BENJI",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "PYTHETH",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "STONKEX",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "RZR",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "TRUMP",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "WMXN",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "RWA",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "NAP",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "KAZONOMICS",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "SUSDZ",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "EMP",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "ARIO",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "USOL",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "TEVA",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "IRA",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "DIME",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "SLR",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "CADC",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "BENFICA",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "WOON",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "KING",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "SATOSHI",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "PLTRC",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "SHIB",
+   "status": "filtered",
+   "reason": "market cap $0.6M is below the $2M minimum"
+  },
+  {
+   "symbol": "IMGN",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "CAESAR",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "TOWER",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "OBOT",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "AMDC",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "TOBY",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "K2",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "WCOP",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "HMND",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "TITN",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ESHARE",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "GS",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "OPN",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "TYBG",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "BNIU",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "SC",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "WIRE",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ISLAND",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "BTCB",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "MSTR",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPURS",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "VADER",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "HOGE",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "LUSH",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "LTAI",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "GITLAWB",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "NFLXC",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "XPRT",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "ESX",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "$PANANA",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "VITARNA",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "AAA",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "REAL",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "HINT",
+   "status": "filtered",
+   "reason": "market cap $0.5M is below the $2M minimum"
+  },
+  {
+   "symbol": "WMC",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "LIQ",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "AEROSTRAT",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "VLR",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "R1",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZKP",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOCHI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "RDNT",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "QI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "JARVIS",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "USUI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "ELONRWA",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "MAG7",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "A1C",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "ENG",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SMT",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "BERRY",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "DGN",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "W\ud83c\udf56",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "TABOSHI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "HYDX",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "NSTR",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "GRG",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "EQTY",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "TTWOC",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "AIKEK",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "HOODC",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SFI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOLTIFI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "GOOGL",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SHITZU",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "$CLAWBANK",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "CBMEGA",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "NEMESIS",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "RAGE",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "AEROBUD",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "WAMPL",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "WUD",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "1000X",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHAMP",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SUPR",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "PLAI",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "USD+",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "SKOP",
+   "status": "filtered",
+   "reason": "market cap $0.4M is below the $2M minimum"
+  },
+  {
+   "symbol": "DEUS",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SEAM",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "PANGEA",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "BSTONK",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "HYPR",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ATTN",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ETHY",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "GPU",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AVGOC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ORCLC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AUBRAI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SSR",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AMETA",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WAGMI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AVL",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "OUSDT",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "EXA",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SKHYC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "EURAU",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MEME.SSI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "CIRCLE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "NOTUS",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ALMANAK",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "RIPE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPY",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "BRS",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WARD",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "NOICE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "LITKEY",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPAIN",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOGE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "OM",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "EARN",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "\u20b8USD",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "WAVE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "BASED",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "FRIEND",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "BCP",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "VOO",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SIBYL",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ASST",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "EFC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AUXR",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SEVILLA",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZERC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "IVT",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "LRDS",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOT",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "CONVO",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MYRAD",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ODAI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ASM",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "STBU",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AMKT",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "DICKBUTT",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "AQUARI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "USR",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "GOZ",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "CONDO",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "UZEC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "TAGAI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "SOVRN",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ANI",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "KIBBLE",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "TESOURO",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MFER",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "PING",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "YOBTC",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "MENGO",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "FACY",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "CLAWD",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZIGGY",
+   "status": "filtered",
+   "reason": "market cap $0.3M is below the $2M minimum"
+  },
+  {
+   "symbol": "1CLAWAI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "GOLDN",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "VCF",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "JESSE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ST",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOOMER",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "USD3",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AAPL",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "APEMAN",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZARO",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "BEC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SHU",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MESSY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "RUSD",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SIRE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SURGE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ROBOTMONEY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "OXI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AMPS",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPUS",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "OWCT",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "RIZ",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WXM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "DIP",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AYB",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "HTEA",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "LLYC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "REPLY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SAUBER",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "NEURON",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOGEVERSE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ALB",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "QCV",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "OMNI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "EVAL",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "GAIA",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHAOS",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "RITE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MSFT",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WELEPHANT",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "VEIL",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "PRE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WTSPYM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SXS",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WASSIE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SNSY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SIMMI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "INTCC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CRCLC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WTFGI",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "PEEZY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "BSDETH",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "BELG",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "PKT",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "IAU",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "IBTC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AVGO",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ROO",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "VGBP",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "IONA",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "BLOCKTRONICS",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MCDC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "PAW",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SAM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOONED",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "ANDY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "GMEC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CODY",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "REM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDT0",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "JUNO",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "WDCC",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CRASH",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "MONSTRO",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "TRVL",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "AM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SAGE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "IHODL",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "LUM",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "KELLYCLAUDE",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "OK",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "JMX",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "SAFA",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "FARTCOIN",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHAD",
+   "status": "filtered",
+   "reason": "market cap $0.2M is below the $2M minimum"
+  },
+  {
+   "symbol": "BASEISFOREVERYONE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PITCH",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BRK.BC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CENTRY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SNOWC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$ARGUE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "OLYN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GENOME",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "OTTO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "KOC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AMD",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BRIAN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AUTONO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BUZ",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DSP",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "UBERC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOTCOIN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PEPE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SFA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SIVR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NKE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOAR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MRVLC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPEC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MRNAC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ADBEC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$HOKK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPACE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WCLP",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PREME",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ISK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "HEU",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "QQQ",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BEAST",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SAMA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TOKEN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MRDN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "EVERY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOMI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SCI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NOWC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NOGS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SHIBA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AIPG",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOLT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CYB3RWR3N",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BRO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BALAJIS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AAOIC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GLORIA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "JACK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "LITEC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PEPE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TREB",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOBO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ATH",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DCAT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "REGEN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AGENT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BOOMER",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NFTWIZ",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "QUAD",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "XVGBASE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "FAIR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CTA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ARCHAI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SN78",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MASQ",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "RYFT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WTCOIN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "IBEX",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "VERONICA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "YNE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CRWVC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "FYNI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ART",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AITV",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GAI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "YOEUR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "RBLXC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WSOL",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "OSO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "REGENT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "COINAGE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DICK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "COMMON",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "RUBI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ZOE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "OS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "HIGHER",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WORTH",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BNKRW",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$FROGGI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NUUM",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TOKEN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SKYA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ARI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SEED",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PAWTH",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "LIKES",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MOTO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CFI",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ROOST",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SPON",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "G3",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "OPENX",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "X420",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "UFC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PPUMP",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BUILD",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "STFY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "COINYE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ORA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DOGC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BAES",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "HIVE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "UP",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SMOL",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "LMY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "VKOIN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "PMO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BIO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ASF",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ROBA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$BYTE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "FLNCHY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GMRT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$OLIVIA2.0",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$ROCKY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TPRO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "VIRGEN",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MONSTA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "POOL",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ELON",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "LOT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "AXR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GMAC",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BEATS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WOLF",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NOOK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "WEWE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SANTA",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MXNE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SUEDE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHOMP",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "$PRO",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "TONY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "UNEAR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "GLUTEU",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MR_LIGHTSPEED",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "DCAT",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "CHAMPZ",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BYTE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MIDAS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ETHE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MONK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "NORMIE",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "MIROSHARK",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "VPAY",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "FLIPR",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "ABX",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "BKS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "SVTS",
+   "status": "filtered",
+   "reason": "market cap $0.1M is below the $2M minimum"
+  },
+  {
+   "symbol": "USDS",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "MTBILL",
+   "status": "filtered",
+   "reason": "stablecoin / pegged cash"
+  },
+  {
+   "symbol": "LINK",
+   "status": "ok"
+  },
+  {
+   "symbol": "UNI",
+   "status": "ok"
+  },
+  {
+   "symbol": "AAVE",
+   "status": "ok"
+  },
+  {
+   "symbol": "ENA",
+   "status": "ok"
+  },
+  {
+   "symbol": "ICP",
+   "status": "ok"
+  },
+  {
+   "symbol": "MORPHO",
+   "status": "ok"
+  },
+  {
+   "symbol": "JITOSOL",
+   "status": "filtered",
+   "reason": "liquid-staking/restaking category"
+  },
+  {
+   "symbol": "AWETH",
+   "status": "ok"
+  },
+  {
+   "symbol": "CLBTC",
+   "status": "filtered",
+   "reason": "liquid-staking/restaking category"
+  },
+  {
+   "symbol": "VVV",
+   "status": "ok"
+  },
+  {
+   "symbol": "SUSDE",
+   "status": "filtered",
+   "reason": "stablecoin category"
+  },
+  {
+   "symbol": "SYRUPUSDC",
+   "status": "filtered",
+   "reason": "stablecoin category"
+  },
+  {
+   "symbol": "CAKE",
+   "status": "ok"
+  },
+  {
+   "symbol": "ETHFI",
+   "status": "filtered",
+   "reason": "liquid-staking/restaking category"
+  },
+  {
+   "symbol": "SPX",
+   "status": "ok"
+  },
+  {
+   "symbol": "CRV",
+   "status": "ok"
+  },
+  {
+   "symbol": "VIRTUAL",
+   "status": "ok"
+  },
+  {
+   "symbol": "PENDLE",
+   "status": "filtered",
+   "reason": "liquid-staking/restaking category"
+  },
+  {
+   "symbol": "SOON",
+   "status": "ok"
+  },
+  {
+   "symbol": "XCN",
+   "status": "ok"
+  },
+  {
+   "symbol": "TRAC",
+   "status": "ok"
+  },
+  {
+   "symbol": "SAND",
+   "status": "ok"
+  },
+  {
+   "symbol": "CHZ",
+   "status": "ok"
+  },
+  {
+   "symbol": "NPC",
+   "status": "ok"
+  },
+  {
+   "symbol": "SNX",
+   "status": "ok"
+  },
+  {
+   "symbol": "1INCH",
+   "status": "ok"
+  },
+  {
+   "symbol": "SUPER",
+   "status": "ok"
+  },
+  {
+   "symbol": "RSR",
+   "status": "ok"
+  },
+  {
+   "symbol": "ZEN",
+   "status": "ok"
+  },
+  {
+   "symbol": "W",
+   "status": "ok"
+  },
+  {
+   "symbol": "YFI",
+   "status": "ok"
+  },
+  {
+   "symbol": "HOT",
+   "status": "ok"
+  },
+  {
+   "symbol": "COW",
+   "status": "ok"
+  },
+  {
+   "symbol": "RED",
+   "status": "ok"
+  },
+  {
+   "symbol": "ALLO",
+   "status": "ok"
+  },
+  {
+   "symbol": "GPS",
+   "status": "ok"
+  },
+  {
+   "symbol": "OMI",
+   "status": "ok"
+  },
+  {
+   "symbol": "SUSHI",
+   "status": "ok"
+  },
+  {
+   "symbol": "T",
+   "status": "ok"
+  },
+  {
+   "symbol": "XVS",
+   "status": "ok"
+  },
+  {
+   "symbol": "SXT",
+   "status": "ok"
+  },
+  {
+   "symbol": "RIF",
+   "status": "ok"
+  },
+  {
+   "symbol": "BRETT",
+   "status": "ok"
+  },
+  {
+   "symbol": "NOCK",
+   "status": "ok"
+  },
+  {
+   "symbol": "TOSHI",
+   "status": "ok"
+  },
+  {
+   "symbol": "MOG",
+   "status": "ok"
+  },
+  {
+   "symbol": "BIO",
+   "status": "ok"
+  },
+  {
+   "symbol": "LSK",
+   "status": "ok"
+  },
+  {
+   "symbol": "KTA",
+   "status": "ok"
+  },
+  {
+   "symbol": "REZ",
+   "status": "filtered",
+   "reason": "liquid-staking/restaking category"
+  },
+  {
+   "symbol": "PRO",
+   "status": "ok"
+  },
+  {
+   "symbol": "DEGEN",
+   "status": "ok"
+  },
+  {
+   "symbol": "MAG7.SSI",
+   "status": "ok"
+  },
+  {
+   "symbol": "BNKR",
+   "status": "ok"
+  },
+  {
+   "symbol": "IOTX",
+   "status": "ok"
+  },
+  {
+   "symbol": "NEIRO",
+   "status": "ok"
+  },
+  {
+   "symbol": "YGG",
+   "status": "ok"
+  },
+  {
+   "symbol": "CTSI",
+   "status": "ok"
+  },
+  {
+   "symbol": "G",
+   "status": "ok"
+  },
+  {
+   "symbol": "CARV",
+   "status": "ok"
+  },
+  {
+   "symbol": "DUAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SKL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "HUNT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ANYONE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ADS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AIXBT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FAI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BEAM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AWE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "POKT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FORT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ZENT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "OLAS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WFRAX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BITCOIN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DEFI.SSI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "RIO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MOVR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CLANKER",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "LAVA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DRB",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "LINGO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MAV",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "OG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "RBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ATM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SN80",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PONKE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GAINS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PRIME",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SERV",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TLOS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BAR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "COOKIE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MAVIA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PSG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PAAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "KRL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "POLS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ALEPH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WILD",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "JUV",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "KEYCAT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DOGINME",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "LMWR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FBOMB",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PEAQ",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SQD",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ELON",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TIG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SYRUP",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "HYPE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AXL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "NVDAC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SN10",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MATH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AFC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CITY",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "LCAP",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ACM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BOSON",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SAUCE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WSOMI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "COMP",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SEDA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CHEX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SDEX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GLMR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ASR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "REI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TAO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ACN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DOG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BASECAT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "EUL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WOO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "APU",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GHST",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PROS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SOLVBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ACBETH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FLUID",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "EIGEN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "UNIBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AP3X",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "XSOLVBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TETH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VANTA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BIM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SN120",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MSETH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TREE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "HBTC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SOL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DOT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "THQ",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MAMO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DEXTF",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SYN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "OHM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "OSAK",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "USUAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SURPLUS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PORTAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "OVER",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WDAG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BALD",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WALLET",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VNX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "L1",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FOOM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MOR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DEUS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ALPHA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "YNETHX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BCOIN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "RE7WETH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SODA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "YOETH",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CAW",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "NVDA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SUSDAI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "EAT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VEE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FP",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DIEM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "FUSE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DREAMS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VITA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WARS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AUDD",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CTX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WBRL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "EDEL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PRIME",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GOOGLC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SN21",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DRV",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GBPA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PEAS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ALI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "STG",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GNUS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AUTO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "METAC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SPCXC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TRUE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PROS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TRA",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WYLDS",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SDAI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "STEAKUSDC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BCSPX",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CADD",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "DEJTRSY",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "UTY",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GLDY",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CUSDO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TRUST",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "GAL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AMZNC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "KYVE",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AAPLC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "SYMM",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "RAIN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "WELL",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VNXAU",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BONSAICOIN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "VCHF",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MXNB",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AUDF",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "CNGN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PRXVT",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "IMO",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "USSI",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TRYB",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "JEUR",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "ERN",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "EVAUSDC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "BASEETH:GUSDCQ",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "MERC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "PEPPER",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "TSLAC",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  },
+  {
+   "symbol": "AEON",
+   "status": "filtered",
+   "reason": "not studied: candidate cap is 60 (raise --max-candidates to include it)"
+  }
+ ],
+ "ts": "2026-12-06 21:11:22",
+ "source": "coingecko",
+ "sentiment": 53
+}

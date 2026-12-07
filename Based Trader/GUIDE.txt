@@ -1,0 +1,163 @@
+BASED TRADER ! by Chris T. - guide
+===========================================
+
+This is a Base-chain-only dip detector. It has its own folder, its own
+database and its own data cache. It is fully standalone. The terminal and
+desktop front ends share the same history, descriptions and icon cache.
+
+START - DESKTOP (Qt 6 / PyQt6)
+-------------------------------
+  cd "/home/chris/Apps/Based Trader"
+  ./run_gui.sh
+
+If PyQt6 is missing, read DEPENDENCIES.md. Quick fallback:
+
+  python3 -m venv .venv
+  . .venv/bin/activate
+  pip install -r requirements-gui.txt
+  ./run_gui.sh
+
+Optional menu entry:
+  ./install_desktop.sh
+
+Desktop controls:
+  DOUBLE-CLICK     open the selected token on CoW Swap (Base)
+  MIDDLE MOUSE     copy the selected token's Base contract
+  ENTER            open the selected token on CoW Swap (Base)
+  CTRL+C           copy the selected contract
+  REFRESH          live rescan
+  search / sort    filter and reorder locally
+  chart buttons    7D / 1M / 3M / 1Y
+  scroll           see the full limit ladder and stats
+
+The desktop chart draws HIGH and LOW labels, the absolute and percent RANGE
+between them, a NOW line and the recommended limit line. The LIMIT BUY LADDER
+uses support, ATR, RSI, trend, risk, quality and unlock flags to suggest a
+fast, balanced and patient entry, a stop and a tactical target.
+
+The table starts in risk-guarded BUY order. BUY mixes quality, +20% odds and
+dip setup, subtracts further-dip risk twice and hard-caps high-risk falling
+knives, so a token cannot rank first just for having fallen the most. The 20%
+column is the token's historical chance of a +20% move in about 30 days. RISK
+is the 0-100 further-dip score; the header adds the band and the empirical
+14-day odds of a lower low / >5% dip. The score combines trend, panic and
+basing evidence in capped groups, so it keeps resolution during a broad
+selloff instead of pinning nearly everything at the maximum. At 75+ BUY is
+capped and graded down; at 80+ (EXTREME) it is forced to zero. Those odds are sample-based
+estimates, not promises.
+
+SOCIAL is LunarCrush social sentiment for the token. Only platforms with real
+posts are counted; thin chatter is marked low-confidence/neutral, and no topic
+is shown honestly as no data. Sentiment only nudges BUY.
+
+Logos are downloaded in the background. Cache locations:
+  data/logos/<contract>.png
+  data/basedtrader.db   (icons table)
+
+The Base mark in the header is drawn by the app with QPainter; it is not an
+external image.
+
+START - TERMINAL
+----------------
+  cd "/home/chris/Apps/Based Trader"
+  python3 basedtrader.py
+
+First run: the screen shows SCANNING THE BASE CHARTS while CoinGecko's
+full Base token list and up to four pages of its Base ecosystem category
+(about 1,000 Base tokens) are loaded, plus the global majors. A full study
+can take a few minutes on the free API; the local cache makes later scans
+faster.
+
+The desktop app runs the same live fetch pipeline and writes every successful
+payload and new daily candle to data/basedtrader.db. It does not depend on a
+separate terminal scan. If the provider returns HTTP 429, an amber banner
+above the status bar shows the request being retried and a live countdown in
+seconds; the scan resumes automatically when the wait ends.
+
+OFFLINE / DEMO
+--------------
+  python3 basedtrader_gui.py --demo
+  python3 basedtrader.py --demo
+  python3 basedtrader.py --selftest
+  python3 basedtrader.py --diagnose=SYMBOL
+
+WHAT IT STUDIES
+---------------
+  Universe       Base tokens with market cap >= $2M (CoinGecko Base
+                 ecosystem category, up to ~1,000 tokens)
+  Excluded       stablecoins, liquid-staking/restaking receipts,
+                 wrapped BTC/ETH, tokenized treasuries/gold/RWA,
+                 and dangerous locked-supply overhang
+  History        365 daily candles, at least 60 days required
+  Indicators     RSI, Bollinger z, SMA20/50/100/200, trend slope,
+                 volatility, drawdown, volume capitulation/dry-up,
+                 swing lows, support clustering
+  Score          risk-guarded BUY: quality + +20% odds + dip setup,
+                 minus further-dip risk (hard caps on dangerous setups)
+  Sentiment      LunarCrush Base topics, confidence-weighted and optional
+  Verdict        STRONG DIP BUY / WATCHLIST / SPECULATIVE / PASS
+
+TERMINAL KEYS
+-------------
+  UP / DOWN        move selection
+  ENTER            open the selected token on CoW Swap (Base)
+  d                deep report (description first, then all evidence)
+  c                terminal chart: 7D / 1M / 3M / 1Y
+  u                token unlock page on DefiLlama
+  s                cycle sort order
+  r                rescan
+  h                help
+  q                quit or back
+
+COW SWAP
+--------
+Enter (or the desktop button) opens:
+
+  https://swap.cow.fi/#/8453/swap/0x4200000000000000000000000000000000000006/<contract>
+
+Chain 8453 is Base. The route sells WETH for the selected token. If the
+token's contract is not known yet, the app resolves it from CoinGecko
+first; the address is also shown on the detail screen as 'Contract (Base)'.
+
+UNLOCK WATCH
+------------
+No hard-coded Base unlock calendar is shipped, because those dates go stale.
+The engine blocks tokens with too little circulating supply and flags large
+live supply increases from its own snapshots. A jump only hard-blocks while
+less than 90% is circulating; above that it gets a visible badge and risk
+penalty instead, so provider revisions or emissions changes do not hide a
+liquid token. Press U for the current DefiLlama unlock page.
+
+Every token dropped before study is listed with its reason in
+data/last_scan.json under "detail" (universe / eligible / gated counts are
+there too), so a missing symbol can always be explained.
+
+DATA
+----
+  data/basedtrader.db      shared database; real Base history is already
+                           loaded in this delivery, delete to rebuild
+  data/logos/              downloaded token artwork
+  data/icon.png            desktop app icon
+  data/supply_history.json circulating-supply snapshots
+  data/last_scan.json      last scan summary
+  data/alert.wav           generated scan-complete sound
+
+Environment knobs:
+  BASEDTRADER_DATA_DIR            alternate data folder
+  BASEDTRADER_RETRIES             network retry attempts
+  BASEDTRADER_RATE_LIMIT_RETRIES  429 retry cap (0 = unlimited)
+  BASEDTRADER_SCAN_PASSES         retry sweeps per scan
+  COINRANKING_API_KEY             optional cross-check
+
+TESTS
+-----
+  python3 basecore.py --selftest
+  python3 basecore.py --cache-stats
+  python3 test_verify.py
+  python3 test_sources.py
+  python3 test_resilience.py
+  python3 test_wait_ui.py
+  QT_QPA_PLATFORM=offscreen python3 test_gui.py
+  LC_ALL=C.UTF-8 python3 tui_smoke.py
+
+Not financial advice. Statistical study, not clairvoyance.
